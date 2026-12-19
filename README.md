@@ -4,7 +4,7 @@ Agente de cibersegurança e análise de vulnerabilidades (**GuardAI**) desenvolv
 
 > **Aviso de uso ético:** conteúdo estritamente educacional e defensivo (AppSec / Blue Team). Não contém payloads de exploração ofensiva; testes devem ocorrer apenas em ambientes isolados.
 
-## Estrutura planejada do laboratório
+## Estrutura do laboratório
 ```text
 agente-de-guarda-dio/
 ├── README.md
