@@ -11,7 +11,7 @@ Base conceitual usada pelo **GuardAI** para triagem de vulnerabilidades, avalia�
 ## Tríade CID
 - **Confidencialidade:** acesso restrito a quem tem autorização.
 - **Integridade:** dados e configurações sem alteração indevida.
-- **Disponibilidade:** acesso contínuo aos serviços e dados.
+- **Disponibilidade:** acesso contínuo a serviços e dados.
 
 ## Pesquisa, múltiplas IAs e bancos de dados
 - **Revisão cruzada com múltiplas IAs:** comparar diagnósticos entre modelos distintos para reduzir alucinações e melhorar continuamente.
@@ -19,4 +19,4 @@ Base conceitual usada pelo **GuardAI** para triagem de vulnerabilidades, avalia�
 - **Validação em laboratório:** registrar confirmações e descartes em ambiente isolado.
 
 ## Limites éticos
-- Uso estritamente defensivo e educacional, sem payloads de exploração ou instruções de ataque real.
+- Uso defensivo e educacional, sem payloads de exploração ou instruções de ataque real.
